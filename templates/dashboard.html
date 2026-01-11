@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ECG Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <h1>ECG Monitoring Dashboard</h1>
+
+    <div class="container">
+        <div class="card">
+            <div class="label">Voltage</div>
+            <div class="value"><span id="volt">---</span> V</div>
+        </div>
+        <div class="card">
+            <div class="label">BPM</div>
+            <div class="value"><span id="bpm">---</span></div>
+        </div>
+    </div>
+
+    <div class="status" id="status">Waiting...</div>
+
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
